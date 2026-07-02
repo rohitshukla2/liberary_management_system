@@ -1,0 +1,20 @@
+Python Basics,Rohit Sharma,5
+Data Structures,Amit Kumar,3
+C Programming,Rajesh Singh,4
+Java Fundamentals,Suresh Verma,2
+Database Management System,Anjali Gupta,6
+Operating Systems,Vikas Mishra,4
+Computer Networks,Pooja Verma,3
+Machine Learning,Neha Singh,2
+Artificial Intelligence,Rahul Kumar,5
+Web Development,Deepak Yadav,7
+Software Engineering,Ankit Srivastava,4
+Cyber Security,Manoj Tiwari,3
+Cloud Computing,Priya Sharma,5
+Data Science,Sneha Gupta,2
+Python Projects,Rakesh Verma,6
+C++ Programming,Nitin Singh,4
+JavaScript Essentials,Ashish Kumar,5
+HTML and CSS Basics,Shubham Mishra,8
+Linux Administration,Abhishek Verma,3
+Computer Graphics,Sachin Yadav,2
